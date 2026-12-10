@@ -1,3 +1,38 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background-color: deepskyblue;
+}
+
+/* 9 white grid blocks in a 3x3 layout on the left */
+.puzzle-grid-drop {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background-color: #ffffff;
+  border: 1px dashed #333333;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+/* Row 1 */
+#grid-1 { left: 0px;   top: 0px; }
+#grid-2 { left: 155px; top: 0px; }
+#grid-3 { left: 310px; top: 0px; }
+
+/* Row 2 */
+#grid-4 { left: 0px;   top: 155px; }
+#grid-5 { left: 155px; top: 155px; }
+#grid-6 { left: 310px; top: 155px; }
+
+/* Row 3 */
+#grid-7 { left: 0px;   top: 310px; }
+#grid-8 { left: 155px; top: 310px; }
+#grid-9 { left: 310px; top: 310px; }
+
 /* 9 puzzle piece images stacked above the grid on the right */
 .puzzle-piece {
   position: absolute;
