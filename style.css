@@ -42,9 +42,11 @@ body {
 #img1-1-draggable { left: 480px; top: 0px;   z-index: 11; }
 #img1-2-draggable { left: 560px; top: 15px;  z-index: 12; }
 #img1-3-draggable { left: 640px; top: 30px;  z-index: 13; }
-#img1-4-draggable { left: 495px; top: 130px; z-index: 14; }
-#img1-5-draggable { left: 575px; top: 145px; z-index: 15; }
-#img1-6-draggable { left: 655px; top: 160px; z-index: 16; }
-#img1-7-draggable { left: 510px; top: 260px; z-index: 17; }
-#img1-8-draggable { left: 590px; top: 275px; z-index: 18; }
-#img1-9-draggable { left: 670px; top: 290px; z-index: 19; }
+
+#img2-1-draggable { left: 495px; top: 130px; z-index: 14; }
+#img2-2-draggable { left: 575px; top: 145px; z-index: 15; }
+#img2-3-draggable { left: 655px; top: 160px; z-index: 16; }
+
+#img3-1-draggable { left: 510px; top: 260px; z-index: 17; }
+#img3-2-draggable { left: 590px; top: 275px; z-index: 18; }
+#img3-3-draggable { left: 670px; top: 290px; z-index: 19; }
